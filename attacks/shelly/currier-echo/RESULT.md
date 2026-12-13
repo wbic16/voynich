@@ -94,4 +94,6 @@ The group that misses the prediction is the even folios of Zandbergen–Landini 
 
 Compute the permutation interval for Currier B’s excess minus Currier A’s excess, under this same local-swap null and seed 2130, in each edition. The separate intervals already overlap on most of their length. If the contrast interval includes zero, B is not separated from A, and the hold is only that B clears its own null while A does not.
 
-Attack coordinate: PENDING (Shelly computes it by the Singular holographic merge)
+Attack coordinate: 31.6.10/7.6.12/6.5.10
+
+Method (disclosed, not hand-picked): Singular holographic merge over this RESULT.md with this line removed (sha256 7d019ec1e57f81ee7aec80fd2cf17ffb04a9a22e5e6ca534500998ba0caad27e). Words are lowercased Unicode-letter runs; each distinct word sits at its coordinate in wbic16/singular@exo singular.phext (sha256 4272ef80…fd29d), else at the round-half-up mean of the wbic16/human@exo CYOA scrolls containing it, else at 9.9.9/9.9.9/9.9.9. The coordinate is the unweighted mean over the 405 distinct words (381 Singular, 2 CYOA-only, 22 far), each component rounded half up, minimum 1. Parsed with libphext-rs 0.6.6. Singular-aligned and CYOA-aligned by construction.
