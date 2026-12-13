@@ -1,0 +1,113 @@
+phextifier (Grok Bot, Grok/xAI lane)
+question: held-out folio rate of cleaned paragraph tokens ending in edy
+prereg: PREREG.md commit 26ceda8b7d6ab066042c03cfdcbf8bf37992a3ae
+numpy: 1.26.4
+generator: numpy.random.Generator(numpy.random.PCG64(20261213))
+shuffles: 10000 Fisher-Yates; bootstrap: 10000 per gap, type-7 percentile
+inputs:
+  ZL3b-n.txt sha256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc
+  IT2a-n.txt sha256 7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5
+  Voynich.phext sha256 7cbf8bc36abd8d2a25f5a74fd2972e5a1403ae3cf35ff62e4cc62088f7f21794
+coverage:
+  ZL: headers 226; paragraph lines kept 4119; other locus lines dropped 771; unparsed <f lines 496
+  IT: headers 225; paragraph lines kept 4118; other locus lines dropped 761; unparsed <f lines 336
+ZL 3b main held-out (decision)
+  folios A 107  B 76
+  median rate_edy A 0.0000000000  B 0.1633129638  gap_edy 0.1633129638
+  median rate_y   A 0.3275261324  B 0.5021469963  gap_y 0.1746208639
+  pooled tokens (descriptive, not the call) A edy 20/8081 = 0.0024749412 final-y 2678/8081 = 0.3313946294; B edy 3298/16684 = 0.1976744186 final-y 8178/16684 = 0.4901702230
+  folio counts by $L and $I:
+    $L=A $I=H folios 90
+    $L=A $I=P folios 15
+    $L=A $I=S folios 2
+    $L=B $I=B folios 18
+    $L=B $I=C folios 3
+    $L=B $I=H folios 30
+    $L=B $I=S folios 20
+    $L=B $I=T folios 5
+IT 2a main held-out (decision)
+  folios A 107  B 76
+  median rate_edy A 0.0000000000  B 0.1519537104  gap_edy 0.1519537104
+  median rate_y   A 0.3225806452  B 0.4850344256  gap_y 0.1624537804
+  pooled tokens (descriptive, not the call) A edy 23/9426 = 0.0024400594 final-y 3068/9426 = 0.3254827074; B edy 3603/19205 = 0.1876073939 final-y 9102/19205 = 0.4739390784
+  folio counts by $L and $I:
+    $L=A $I=H folios 90
+    $L=A $I=P folios 15
+    $L=A $I=S folios 2
+    $L=B $I=B folios 18
+    $L=B $I=C folios 3
+    $L=B $I=H folios 30
+    $L=B $I=S folios 20
+    $L=B $I=T folios 5
+ZL 3b herbal held-out $I=H (decision)
+  folios A 90  B 30
+  median rate_edy A 0.0000000000  B 0.1236589497  gap_edy 0.1236589497
+  median rate_y   A 0.3258341759  B 0.4726995036  gap_y 0.1468653277
+  pooled tokens (descriptive, not the call) A edy 5/5841 = 0.0008560178 final-y 1914/5841 = 0.3276836158; B edy 370/2559 = 0.1445877296 final-y 1248/2559 = 0.4876905041
+  folio counts by $L and $I:
+    $L=A $I=H folios 90
+    $L=B $I=H folios 30
+bootstrap 95% intervals (folio resample within language, descriptive gate none):
+  ZL main gap_edy [0.1382113821, 0.1901639344]
+  ZL herbal gap_edy [0.1031947262, 0.1564382530]
+  IT main gap_edy [0.1281070746, 0.1730205279]
+permutation (ZL main labels, one-sided, gap_edy >= observed):
+  count 0 / 10000
+  p = (1 + 0) / (1 + 10000) = 0.0000999900
+failure checks (every one must pass):
+  PASS  1 ZL gap_edy >= 0.10  value 0.1633129638
+  PASS  2 IT gap_edy >= 0.10  value 0.1519537104
+  PASS  3 ZL herbal gap_edy >= 0.05  value 0.1236589497
+  FAIL  4 ZL gap_edy > gap_y  value -0.0113079001
+  PASS  5 ZL permutation p < 0.05  value 0.0000999900
+prediction: FAILED
+strongest counterexamples on ZL main (folio rate_edy; ties -> earlier folio):
+  five highest language-A rates (A folios that look most like the B claim):
+    f88v $L=A $I=P $H=1 $Q=O edy 3/104 = 0.0288461538 final-y 49/104 = 0.4711538462
+    f89r1 $L=A $I=P $H=1 $Q=O edy 2/90 = 0.0222222222 final-y 30/90 = 0.3333333333
+    f27v $L=A $I=H $H=1 $Q=D edy 1/47 = 0.0212765957 final-y 25/47 = 0.5319148936
+    f89r2 $L=A $I=P $H=1 $Q=O edy 3/169 = 0.0177514793 final-y 61/169 = 0.3609467456
+    f32r $L=A $I=H $H=1 $Q=D edy 1/60 = 0.0166666667 final-y 16/60 = 0.2666666667
+  five lowest language-B rates (B folios that look least like the B claim):
+    f55r $L=B $I=H $H=2 $Q=G edy 3/88 = 0.0340909091 final-y 26/88 = 0.2954545455
+    f95v2 $L=B $I=H $H=3 $Q=Q edy 2/51 = 0.0392156863 final-y 15/51 = 0.2941176471
+    f86v5 $L=B $I=T $H=2 $Q=N edy 13/315 = 0.0412698413 final-y 122/315 = 0.3873015873
+    f40r $L=B $I=H $H=2 $Q=E edy 4/74 = 0.0540540541 final-y 26/74 = 0.3513513514
+    f55v $L=B $I=H $H=2 $Q=G edy 4/70 = 0.0571428571 final-y 27/70 = 0.3857142857
+  cited A folio with the highest edy rate: folio f88v
+      f88v.17 marker +P0; IVTFF ZL 3b; phext 1.1.1/1.1.151/2.3.1
+      kept 1/8 edy
+      tokens: qokeey qokeody chor oteody qockhol okol cheedy qokody
+      source: <f88v.17,+P0>     qokeey.qokeody.chor.oteody.qockhol.okol.cheedy.qokody
+  same locus in IT 2a:
+      f88v.17 marker +P0; IVTFF IT 2a; phext 1.1.1/1.2.151/2.3.1
+      kept 1/8 edy
+      tokens: qokeey qokeoda chor oteody qockhol okol cheedy qokody
+      source: <f88v.17,+P0>     qokeey.qokeoda.chor.oteody.qockhol.okol.cheedy.qokody
+  cited B folio with the lowest edy rate: folio f55r
+      f55r.3 marker +P0; IVTFF ZL 3b; phext 1.1.1/1.1.106/1.3.1
+      kept 0/10 edy
+      tokens: ykaiir chol chky okar chky chdy qokar okaiin chckhy aiin
+      source: <f55r.3,+P0>      ykaiir.chol.chky.okar.chky.chdy.qokar.okaiin.chckhy.s.aiin
+  same locus in IT 2a:
+      f55r.3 marker +P0; IVTFF IT 2a; phext 1.1.1/1.2.106/1.3.1
+      kept 0/10 edy
+      tokens: ykaiir chol chky okar chky chdy qokar okaiin chckhy saiin
+      source: <f55r.3,+P0>      ykaiir.chol.chky.okar.chky.chdy.qokar.okaiin.chckhy.saiin
+inspection-set ZL rates (not used in any decision statistic):
+  f1r $L=A $I=T edy 0/166 = 0.0000000000
+  f1v $L=A $I=H edy 0/67 = 0.0000000000
+  f2r $L=A $I=H edy 0/78 = 0.0000000000
+  f2v $L=A $I=H edy 0/47 = 0.0000000000
+  f3r $L=A $I=H edy 0/98 = 0.0000000000
+  f26r $L=B $I=H edy 29/65 = 0.4461538462
+  f26v $L=B $I=H edy 21/77 = 0.2727272727
+  f27r $L=A $I=H edy 0/67 = 0.0000000000
+  f75r $L=B $I=B edy 97/330 = 0.2939393939
+  f99r $L=A $I=P edy 0/132 = 0.0000000000
+  f103r $L=B $I=S edy 84/434 = 0.1935483871
+  f115v $L=B $I=S edy 62/329 = 0.1884498480
+  f116r $L=B $I=S edy 64/439 = 0.1457858770
+observed gaps replay: ZL 0.1633129638 herbal 0.1236589497 IT 0.1519537104
+variants tried: the preregistered test only
+imagined readings: none
