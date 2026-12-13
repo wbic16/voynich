@@ -1,0 +1,17 @@
+bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc ZL3b-n.txt
+7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5 IT2a-n.txt
+7cbf8bc36abd8d2a25f5a74fd2972e5a1403ae3cf35ff62e4cc62088f7f21794 Voynich.phext
+Training: 278 ZL pairs on 47 odd leaves
+ZL-primary: 236 pairs, 45 leaves, 185/43/8 W/L/T; 80.085% accuracy; 95% leaf bootstrap [73.418, 86.134]%; p=4.99975e-05 (one-sided)
+  strongest wrong ranking: <f8r.17,+P0> 1.1.1/1.1.15/3.4.1 chol vs dchy; log score ratio=-3.9705
+  weakest leaf with at least 3 pairs: f84, 33.3% over 9 pairs
+IT-frozen-transfer: 300 pairs, 47 leaves, 233/59/8 W/L/T; 79.000% accuracy; 95% leaf bootstrap [72.466, 84.800]%; p=4.99975e-05 (one-sided)
+  strongest wrong ranking: <f8r.17,+P0> 1.1.1/1.2.15/3.4.1 chol vs dchy; log score ratio=-3.9705
+  weakest leaf with at least 3 pairs: f84, 36.4% over 11 pairs
+ZL-position-2-vs-3: 228 pairs, 46 leaves, 90/113/25 W/L/T; 44.956% accuracy; 95% leaf bootstrap [39.323, 50.448]%; p=0.967402 (one-sided)
+  strongest wrong ranking: <f88r.10,+P0> 1.1.1/1.1.150/1.4.1 cheol vs saiin; log score ratio=-4.7425
+  weakest leaf with at least 3 pairs: f42, 8.3% over 6 pairs
+IT-position-2-vs-3: 317 pairs, 46 leaves, 128/156/33 W/L/T; 45.584% accuracy; 95% leaf bootstrap [40.816, 50.348]%; p=0.968302 (one-sided)
+  strongest wrong ranking: <f102v1.12,+P0> 1.1.1/1.2.179/1.6.1 cheol vs doiir; log score ratio=-5.2434
+  weakest leaf with at least 3 pairs: f20, 16.7% over 3 pairs
+Overlapping held-out primary loci: 231, including 208 identical token pairs.
