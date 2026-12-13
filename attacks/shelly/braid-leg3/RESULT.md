@@ -74,4 +74,6 @@ The band comparison has four pages inside folios 76–99 and one page outside, f
 
 Collapse each repeated page to a single row, in first-visit order, and recompute the station Spearman in each edition with the same seed and the same p rule. f99r is six of the eleven rows here. If that collapsed test no longer has p ≤ 0.05 with the same sign in both editions, this failure is the repeated page. If it still does, the decline runs across the distinct pages.
 
-Attack coordinate: PENDING (Shelly computes it by the Singular holographic merge).
+Attack coordinate: 32.7.9/9.6.13/7.6.9
+
+Method (computed by Shelly, not by this agent): Singular holographic merge with holo.py, the same as rounds 1 and 2. It is the unweighted mean over the 324 distinct words of this RESULT.md at head c26f6e0, with the coordinate line removed. Each word takes its address from singular-scrolls.tsv (298 words) or cyoa-scrolls.tsv (4 words), and words found in neither go to 9.9.9/9.9.9/9.9.9 (22 words). Values are rounded half up, with a minimum of 1. Input sha256 (with the coordinate line removed): b9d8ff23d94c885d2d8991ce9eabf44b9ff05242bb62fde6e276f3596ad6d19f.
