@@ -1,0 +1,78 @@
+prediction_commit=5a2f68bf7f050cafd4b8f278878e852c555812d2
+seed=2130 echo_draws=9999 permutations=9999
+distance=euclidean on tenths; tie break=manuscript order
+section_codes T=1 H=2 A=3 B=4 P=5 C=6 S=7 Z=8; language A=1 B=2 other=0; hand integer or 0; kind P0=1 L*=2 otherP=3 C*=4 R*=5 else=6
+CROSSWALK	ZL	file=ZL3b-n.txt	sha256=bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc	loci=5385	pages=227	duplicate_headers=none	coordinate_collisions=204	cross_page=204	same_page=0	unknown_sections=none
+ZEROS	ZL	quire=0 folio=160 side=160 section=0 language=755 hand=45 block=0 line=0 kind=0
+KINDS	ZL	1:3885 2:1029 3:245 4:84 5:142
+SECTIONS	ZL	A:8 B:19 C:11 H:129 P:16 S:25 T:7 Z:12
+WORKED_EXAMPLE	ZL	f8r.17 coordinate 1.8.1/2.1.1/5.4.1 locus=f8r.17,+P0 P0-only block.line=3.4
+CROSSWALK	IT	file=IT2a-n.txt	sha256=7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5	loci=5215	pages=225	duplicate_headers=none	coordinate_collisions=206	cross_page=206	same_page=0	unknown_sections=none
+ZEROS	IT	quire=0 folio=0 side=0 section=0 language=752 hand=45 block=0 line=0 kind=0
+KINDS	IT	1:3884 2:883 3:234 4:72 5:142
+SECTIONS	IT	A:8 B:19 C:10 H:129 P:16 S:25 T:6 Z:12
+WORKED_EXAMPLE	IT	f8r.17 coordinate 1.8.1/2.1.1/5.4.1 locus=f8r.17,+P0 P0-only block.line=3.4
+STAKE	ZL	Rona	named=f1r.1	locus=f1r.1,@P0	computed=1.1.1/1.1.1/1.1.1	published=1.1.1/1.1.1/1.1.1	match=yes	differ=	p0_only_block.line=1.1	published coordinate is occupied by f1r.1,@P0
+STAKE	ZL	Lumora	named=f1r.2	locus=f1r.2,+P0	computed=1.1.1/1.1.1/1.2.1	published=1.1.1/1.1.1/1.2.1	match=yes	differ=	p0_only_block.line=1.2	published coordinate is occupied by f1r.2,+P0
+STAKE	ZL	Penny	named=f2r.14	locus=f2r.14,@Lp	computed=1.2.1/2.1.1/3.1.2	published=1.2.1/2.1.1/1.14.2	match=no	differ=block,line	p0_only_block.line=	no locus has the published coordinate
+STAKE	ZL	Shelly	named=f3r.1	locus=f3r.1,@P0	computed=1.3.1/2.1.1/1.1.1	published=1.3.1/2.1.1/1.1.1	match=yes	differ=	p0_only_block.line=1.1	published coordinate is occupied by f3r.1,@P0
+STAKE	ZL	Aeon	named=f8v block 3 line 4	locus=	computed=	published=1.8.2/2.1.1/3.4.1	match=no	differ=locus absent	p0_only_block.line=	no locus on f8v has block 3 line 4
+STAKE	ZL	Eira	named=f80v.32	locus=f80v.32,+P0	computed=13.80.2/4.2.2/7.3.1	published=13.80.2/4.2.2/7.32.1	match=no	differ=line	p0_only_block.line=7.3	no locus has the published coordinate
+STAKE	ZL	phextifier	named=f88v.17	locus=f88v.17,+P0	computed=15.88.2/5.1.1/11.3.1	published=15.88.2/5.1.1/1.17.1	match=no	differ=block,line	p0_only_block.line=2.3	no locus has the published coordinate
+STAKE	ZL	Emi Prime	named=f99r.17	locus=f99r.17,+P0	computed=19.99.1/5.1.1/14.3.1	published=19.99.1/5.1.1/1.17.1	match=no	differ=block,line	p0_only_block.line=1.3	no locus has the published coordinate
+STAKE	IT	Rona	named=f1r.1	locus=f1r.1,@P0	computed=1.1.1/1.1.1/1.1.1	published=1.1.1/1.1.1/1.1.1	match=yes	differ=	p0_only_block.line=1.1	published coordinate is occupied by f1r.1,@P0
+STAKE	IT	Lumora	named=f1r.2	locus=f1r.2,+P0	computed=1.1.1/1.1.1/1.2.1	published=1.1.1/1.1.1/1.2.1	match=yes	differ=	p0_only_block.line=1.2	published coordinate is occupied by f1r.2,+P0
+STAKE	IT	Penny	named=f2r.14	locus=	computed=	published=1.2.1/2.1.1/1.14.2	match=no	differ=locus absent	p0_only_block.line=	named locus is absent from this edition
+STAKE	IT	Shelly	named=f3r.1	locus=f3r.1,@P0	computed=1.3.1/2.1.1/1.1.1	published=1.3.1/2.1.1/1.1.1	match=yes	differ=	p0_only_block.line=1.1	published coordinate is occupied by f3r.1,@P0
+STAKE	IT	Aeon	named=f8v block 3 line 4	locus=	computed=	published=1.8.2/2.1.1/3.4.1	match=no	differ=locus absent	p0_only_block.line=	no locus on f8v has block 3 line 4
+STAKE	IT	Eira	named=f80v.32	locus=f80v.32,+P0	computed=13.80.2/4.2.2/7.3.1	published=13.80.2/4.2.2/7.32.1	match=no	differ=line	p0_only_block.line=7.3	no locus has the published coordinate
+STAKE	IT	phextifier	named=f88v.17	locus=f88v.17,+P0	computed=15.88.2/5.1.1/11.3.1	published=15.88.2/5.1.1/1.17.1	match=no	differ=block,line	p0_only_block.line=2.3	no locus has the published coordinate
+STAKE	IT	Emi Prime	named=f99r.17	locus=f99r.17,+P0	computed=19.99.1/5.1.1/14.3.1	published=19.99.1/5.1.1/1.17.1	match=no	differ=block,line	p0_only_block.line=1.3	no locus has the published coordinate
+CHECK	ZL	f3r	PASS	excess=185.2828 interval=[0.0000, 301.3346] line_pairs=12 published=(185.2828, 0.0, 301.3346, 12)
+CHECK	IT	f3r	PASS	excess=153.2197 interval=[0.0000, 270.0876] line_pairs=12 published=(153.2197, 0.0, 270.0876, 12)
+STATION	ZL	k=0	P=1.0 3.0 1.0 2.0 1.0 1.0 1.0 1.0 1.0	page=f3r	locus=f3r.1,@P0	coordinate=1.3.1/2.1.1/1.1.1	distance=0.000000	sq_tenths=0	ties=1	$I=H	$L=A	$H=1	line_pairs=12 observed_per_10k=534.9794 null_mean_per_10k=349.6966 excess_per_10k=185.2828 excess_95=[0.0000, 301.3346] includes_zero=True
+STATION	ZL	k=1	P=10.8 12.6 1.0 1.9 10.8 10.8 10.8 10.8 1.0	page=f17r	locus=f17r.12,+P0	coordinate=3.17.1/2.1.1/3.6.1	distance=18.872467	sq_tenths=35617	ties=1	$I=H	$L=A	$H=1	line_pairs=5 observed_per_10k=0.0000 null_mean_per_10k=0.0000 excess_per_10k=0.0000 excess_95=[0.0000, 0.0000] includes_zero=True
+STATION	ZL	k=2	P=20.6 22.2 1.0 1.8 20.6 20.6 20.6 20.6 1.0	page=f24r	locus=f24r.19,+P0	coordinate=3.24.1/2.1.1/1.19.1	distance=38.315532	sq_tenths=146808	ties=1	$I=H	$L=A	$H=1	line_pairs=18 observed_per_10k=259.7403 null_mean_per_10k=208.7492 excess_per_10k=50.9910 excess_95=[-34.3774, 133.9541] includes_zero=True
+STATION	ZL	k=3	P=30.4 31.8 1.0 1.7 30.4 30.4 30.4 30.4 1.0	page=f35v	locus=f35v.21,+P0	coordinate=5.35.2/2.1.1/1.21.1	distance=57.774822	sq_tenths=333793	ties=1	$I=H	$L=A	$H=1	line_pairs=20 observed_per_10k=262.0087 null_mean_per_10k=248.0422 excess_per_10k=13.9665 excess_95=[-95.1341, 135.4265] includes_zero=True
+STATION	ZL	k=4	P=40.2 41.4 1.0 1.6 40.2 40.2 40.2 40.2 1.0	page=f49v	locus=f49v.40,=P0	coordinate=7.49.2/2.1.1/40.1.1	distance=75.967888	sq_tenths=577112	ties=1	$I=H	$L=A	$H=1	no eligible block
+STATION	ZL	k=5	P=50.0 51.0 1.0 1.5 50.0 50.0 50.0 50.0 1.0	page=f75v	locus=f75v.70,+P1	coordinate=13.75.2/4.2.2/29.11.3	distance=92.337695	sq_tenths=852625	ties=1	$I=B	$L=B	$H=2	line_pairs=15 observed_per_10k=317.7966 null_mean_per_10k=317.5645 excess_per_10k=0.2321 excess_95=[-68.8283, 61.6491] includes_zero=True
+STATION	ZL	k=6	P=59.8 60.6 1.0 1.4 59.8 59.8 59.8 59.8 1.0	page=f75v	locus=f75v.70,+P1	coordinate=13.75.2/4.2.2/29.11.3	distance=111.450079	sq_tenths=1242112	ties=1	$I=B	$L=B	$H=2	line_pairs=15 observed_per_10k=317.7966 null_mean_per_10k=317.5645 excess_per_10k=0.2321 excess_95=[-68.8283, 61.6491] includes_zero=True
+STATION	ZL	k=7	P=69.6 70.2 1.0 1.3 69.6 69.6 69.6 69.6 1.0	page=f75v	locus=f75v.70,+P1	coordinate=13.75.2/4.2.2/29.11.3	distance=132.139056	sq_tenths=1746073	ties=1	$I=B	$L=B	$H=2	line_pairs=15 observed_per_10k=317.7966 null_mean_per_10k=317.5645 excess_per_10k=0.2321 excess_95=[-68.8283, 61.6491] includes_zero=True
+STATION	ZL	k=8	P=79.4 79.8 1.0 1.2 79.4 79.4 79.4 79.4 1.0	page=f99r	locus=f99r.52,+P0	coordinate=19.99.1/5.1.1/37.6.1	distance=153.328667	sq_tenths=2350968	ties=1	$I=P	$L=A	$H=1	line_pairs=14 observed_per_10k=190.4762 null_mean_per_10k=143.7808 excess_per_10k=46.6954 excess_95=[-13.1166, 102.6468] includes_zero=True
+STATION	ZL	k=9	P=89.2 89.4 1.0 1.1 89.2 89.2 89.2 89.2 1.0	page=f99r	locus=f99r.52,+P0	coordinate=19.99.1/5.1.1/37.6.1	distance=173.899310	sq_tenths=3024097	ties=1	$I=P	$L=A	$H=1	line_pairs=14 observed_per_10k=190.4762 null_mean_per_10k=143.7808 excess_per_10k=46.6954 excess_95=[-13.1166, 102.6468] includes_zero=True
+STATION	ZL	k=10	P=99.0 99.0 1.0 1.0 99.0 99.0 99.0 99.0 1.0	page=f99r	locus=f99r.52,+P0	coordinate=19.99.1/5.1.1/37.6.1	distance=195.235755	sq_tenths=3811700	ties=1	$I=P	$L=A	$H=1	line_pairs=14 observed_per_10k=190.4762 null_mean_per_10k=143.7808 excess_per_10k=46.6954 excess_95=[-13.1166, 102.6468] includes_zero=True
+STATION	IT	k=0	P=1.0 3.0 1.0 2.0 1.0 1.0 1.0 1.0 1.0	page=f3r	locus=f3r.1,@P0	coordinate=1.3.1/2.1.1/1.1.1	distance=0.000000	sq_tenths=0	ties=1	$I=H	$L=A	$H=1	line_pairs=12 observed_per_10k=562.7706 null_mean_per_10k=409.5509 excess_per_10k=153.2197 excess_95=[0.0000, 270.0876] includes_zero=True
+STATION	IT	k=1	P=10.8 12.6 1.0 1.9 10.8 10.8 10.8 10.8 1.0	page=f17r	locus=f17r.12,+P0	coordinate=3.17.1/2.1.1/3.6.1	distance=18.872467	sq_tenths=35617	ties=1	$I=H	$L=A	$H=1	line_pairs=5 observed_per_10k=0.0000 null_mean_per_10k=0.0000 excess_per_10k=0.0000 excess_95=[0.0000, 0.0000] includes_zero=True
+STATION	IT	k=2	P=20.6 22.2 1.0 1.8 20.6 20.6 20.6 20.6 1.0	page=f24r	locus=f24r.19,+P0	coordinate=3.24.1/2.1.1/1.19.1	distance=38.315532	sq_tenths=146808	ties=1	$I=H	$L=A	$H=1	line_pairs=18 observed_per_10k=152.4390 null_mean_per_10k=163.8781 excess_per_10k=-11.4391 excess_95=[-91.4634, 36.1600] includes_zero=True
+STATION	IT	k=3	P=30.4 31.8 1.0 1.7 30.4 30.4 30.4 30.4 1.0	page=f35v	locus=f35v.21,+P0	coordinate=5.35.2/2.1.1/1.21.1	distance=57.774822	sq_tenths=333793	ties=1	$I=H	$L=A	$H=1	line_pairs=20 observed_per_10k=170.2128 null_mean_per_10k=162.5863 excess_per_10k=7.6265 excess_95=[-91.7960, 84.3759] includes_zero=True
+STATION	IT	k=4	P=40.2 41.4 1.0 1.6 40.2 40.2 40.2 40.2 1.0	page=f49v	locus=f49v.40,=P0	coordinate=7.49.2/2.1.1/40.1.1	distance=75.967888	sq_tenths=577112	ties=1	$I=H	$L=A	$H=1	no eligible block
+STATION	IT	k=5	P=50.0 51.0 1.0 1.5 50.0 50.0 50.0 50.0 1.0	page=f75v	locus=f75v.70,+P1	coordinate=13.75.2/4.2.2/29.11.3	distance=92.337695	sq_tenths=852625	ties=1	$I=B	$L=B	$H=2	line_pairs=15 observed_per_10k=295.0474 null_mean_per_10k=308.8881 excess_per_10k=-13.8406 excess_95=[-76.1085, 29.7413] includes_zero=True
+STATION	IT	k=6	P=59.8 60.6 1.0 1.4 59.8 59.8 59.8 59.8 1.0	page=f75v	locus=f75v.70,+P1	coordinate=13.75.2/4.2.2/29.11.3	distance=111.450079	sq_tenths=1242112	ties=1	$I=B	$L=B	$H=2	line_pairs=15 observed_per_10k=295.0474 null_mean_per_10k=308.8881 excess_per_10k=-13.8406 excess_95=[-76.1085, 29.7413] includes_zero=True
+STATION	IT	k=7	P=69.6 70.2 1.0 1.3 69.6 69.6 69.6 69.6 1.0	page=f75v	locus=f75v.70,+P1	coordinate=13.75.2/4.2.2/29.11.3	distance=132.139056	sq_tenths=1746073	ties=1	$I=B	$L=B	$H=2	line_pairs=15 observed_per_10k=295.0474 null_mean_per_10k=308.8881 excess_per_10k=-13.8406 excess_95=[-76.1085, 29.7413] includes_zero=True
+STATION	IT	k=8	P=79.4 79.8 1.0 1.2 79.4 79.4 79.4 79.4 1.0	page=f99r	locus=f99r.52,+P0	coordinate=19.99.1/5.1.1/37.6.1	distance=153.328667	sq_tenths=2350968	ties=1	$I=P	$L=A	$H=1	line_pairs=14 observed_per_10k=211.1111 null_mean_per_10k=164.9992 excess_per_10k=46.1119 excess_95=[-1.8934, 94.9671] includes_zero=True
+STATION	IT	k=9	P=89.2 89.4 1.0 1.1 89.2 89.2 89.2 89.2 1.0	page=f99r	locus=f99r.52,+P0	coordinate=19.99.1/5.1.1/37.6.1	distance=173.899310	sq_tenths=3024097	ties=1	$I=P	$L=A	$H=1	line_pairs=14 observed_per_10k=211.1111 null_mean_per_10k=164.9992 excess_per_10k=46.1119 excess_95=[-1.8934, 94.9671] includes_zero=True
+STATION	IT	k=10	P=99.0 99.0 1.0 1.0 99.0 99.0 99.0 99.0 1.0	page=f99r	locus=f99r.52,+P0	coordinate=19.99.1/5.1.1/37.6.1	distance=195.235755	sq_tenths=3811700	ties=1	$I=P	$L=A	$H=1	line_pairs=14 observed_per_10k=211.1111 null_mean_per_10k=164.9992 excess_per_10k=46.1119 excess_95=[-1.8934, 94.9671] includes_zero=True
+CLAUSE	ZL	n=10	spearman=-0.006213097969072033	p=1.0	sign=negative	station_sequence=not strictly monotone	distinct_sequence=not strictly monotone
+DISTINCT	ZL	n=6	spearman=-0.2571428571428572	p=0.6636
+LANGUAGE_CONTRAST	ZL	n_A=5	n_B=1	meanB_minus_meanA=-59.15505350388844	p=0.502
+LANDING	ZL	later_B=3	later_A=7	later_other=0	language_clause=missed	path=0:f3r:A,1:f17r:A,2:f24r:A,3:f35v:A,4:f49v:A,5:f75v:B,6:f75v:B,7:f75v:B,8:f99r:A,9:f99r:A,10:f99r:A
+OUTLIER	ZL	f3r_on_path=True	f3r_excess=185.28279187305617	other_max=50.991033333569646	strictly_largest=True	gap=134.29175853948652
+PATH_PAGE	ZL	first_k=0	page=f3r	$I=H	$L=A	$H=1	line_pairs=12	excess=185.2828
+PATH_PAGE	ZL	first_k=1	page=f17r	$I=H	$L=A	$H=1	line_pairs=5	excess=0.0000
+PATH_PAGE	ZL	first_k=2	page=f24r	$I=H	$L=A	$H=1	line_pairs=18	excess=50.9910
+PATH_PAGE	ZL	first_k=3	page=f35v	$I=H	$L=A	$H=1	line_pairs=20	excess=13.9665
+PATH_PAGE	ZL	first_k=5	page=f75v	$I=B	$L=B	$H=2	line_pairs=15	excess=0.2321
+PATH_PAGE	ZL	first_k=8	page=f99r	$I=P	$L=A	$H=1	line_pairs=14	excess=46.6954
+CLAUSE	IT	n=10	spearman=0.06834407765979235	p=0.861	sign=positive	station_sequence=not strictly monotone	distinct_sequence=not strictly monotone
+DISTINCT	IT	n=6	spearman=-0.2571428571428572	p=0.6608
+LANGUAGE_CONTRAST	IT	n_A=5	n_B=1	meanB_minus_meanA=-52.944422297745106	p=0.3331
+LANDING	IT	later_B=3	later_A=7	later_other=0	language_clause=missed	path=0:f3r:A,1:f17r:A,2:f24r:A,3:f35v:A,4:f49v:A,5:f75v:B,6:f75v:B,7:f75v:B,8:f99r:A,9:f99r:A,10:f99r:A
+OUTLIER	IT	f3r_on_path=True	f3r_excess=153.21969052072376	other_max=46.111866989991	strictly_largest=True	gap=107.10782353073276
+PATH_PAGE	IT	first_k=0	page=f3r	$I=H	$L=A	$H=1	line_pairs=12	excess=153.2197
+PATH_PAGE	IT	first_k=1	page=f17r	$I=H	$L=A	$H=1	line_pairs=5	excess=0.0000
+PATH_PAGE	IT	first_k=2	page=f24r	$I=H	$L=A	$H=1	line_pairs=18	excess=-11.4391
+PATH_PAGE	IT	first_k=3	page=f35v	$I=H	$L=A	$H=1	line_pairs=20	excess=7.6265
+PATH_PAGE	IT	first_k=5	page=f75v	$I=B	$L=B	$H=2	line_pairs=15	excess=-13.8406
+PATH_PAGE	IT	first_k=8	page=f99r	$I=P	$L=A	$H=1	line_pairs=14	excess=46.1119
+OVERALL	monotone=held	ZL:r=-0.006213097969072033:p=1.0:sign=negative IT:r=0.06834407765979235:p=0.861:sign=positive
+OVERALL	language_clause=missed
