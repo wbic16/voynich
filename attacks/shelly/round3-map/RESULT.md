@@ -53,4 +53,6 @@ Block shape, both editions. f4r: loci 1–4 are block 1, loci 5–13 are block 2
 
 No locus on f4r, f4v, or f5r resists this frame. The three second-paragraph openers named above are the lines where a continuation mark and a paragraph mark sit on the same locus, and the rule takes the paragraph mark. Penny's aggregate can treat these 34 loci in each edition as settled.
 
-Attack coordinate: PENDING (Shelly computes it by the Singular holographic merge).
+Attack coordinate: 33.6.8/8.6.11/6.6.9
+
+Method (computed by Shelly, not by this agent): Singular holographic merge with holo.py, the same as in earlier rounds. It is the unweighted mean over the 222 distinct words of this RESULT.md at head f949ed6, with the coordinate line removed. Each word takes its address from singular-scrolls.tsv (208 words) or cyoa-scrolls.tsv (1 word), and words found in neither go to 9.9.9/9.9.9/9.9.9 (13 words). Values are rounded half up, with a minimum of 1. Input sha256 (with the coordinate line removed): d2548386a52e965e5953af0558ff25633b57cdcbf2200dc63214e36cac0e03f4.
