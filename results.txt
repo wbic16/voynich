@@ -1,0 +1,13 @@
+ZL3b-n.txt 202 pages with P0 data; 475 eligible blocks; 3225 eligible lines; [  1616   5557 170410]
+exact per 10k, observed / mean / central 95% / upper p 94.83 90.88 [87.27 94.45] 0.0144
+one edit per 10k, observed / mean / central 95% / upper p 326.1 306.61 [299.93 313.45] 0.0002
+IT2a-n.txt 202 pages with P0 data; 478 eligible blocks; 3215 eligible lines; [  1662   5678 182800]
+exact per 10k, observed / mean / central 95% / upper p 90.92 86.6 [83.22 89.96] 0.0084
+one edit per 10k, observed / mean / central 95% / upper p 310.61 293.43 [287.14 299.61] 0.0002
+Local swaps, unique disjoint sets, exact forced to zero
+ZL3b-n.txt 202 pages with P0 data; 475 eligible blocks; 3225 eligible lines; [     0   3675 138596]
+exact per 10k, observed / mean / central 95% / upper p 0.0 0.0 [0. 0.] 1.0
+one edit per 10k, observed / mean / central 95% / upper p 265.16 258.31 [253.94 262.52] 0.001
+IT2a-n.txt 202 pages with P0 data; 478 eligible blocks; 3215 eligible lines; [     0   3763 149541]
+exact per 10k, observed / mean / central 95% / upper p 0.0 0.0 [0. 0.] 1.0
+one edit per 10k, observed / mean / central 95% / upper p 251.64 245.04 [240.94 249.14] 0.0008
