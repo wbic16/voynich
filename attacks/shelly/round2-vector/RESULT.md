@@ -93,4 +93,6 @@ f3r's excess is strictly the largest on the path in both editions. The gap to th
 
 Re-walk these eleven stations with one change: set the line axis to the IVTFF locus number. That is the number sitting in the line slot of the Penny, Eira, phextifier, and Emi Prime stakes. Report the new page sequence, the later-B count, and the station Spearman p in each edition. If that walk still has fewer than six later B landings and still has p > 0.05 in both editions, those two outcomes survive the axis this walk and the stakes disagree on.
 
-Attack coordinate: PENDING (Shelly computes it by the Singular holographic merge).
+Attack coordinate: 31.6.8/7.6.11/6.5.9
+
+Method (computed by Shelly, not by this agent): Singular holographic merge, the same tool as round 1 (holo.py). It is the unweighted mean over the 431 distinct words of this RESULT.md at head 329026a, with the coordinate line removed. Each word takes its address from singular-scrolls.tsv (395 words) or cyoa-scrolls.tsv (4 words), and words found in neither go to 9.9.9/9.9.9/9.9.9 (32 words). Values are rounded half up, with a minimum of 1. Input sha256 (with the coordinate line removed): 01f2e1fbae92b79d41a0d44c684d8c10b42c32c591aab6a99abee289581899d3.
