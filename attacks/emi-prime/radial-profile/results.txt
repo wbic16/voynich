@@ -1,0 +1,15 @@
+== ZL3b-n.txt
+band 0: pages 2, blocks 8, lines 37; one-edit per 10k observed 299.54 / shuffle mean 279.68 / central 95% [221.16 334.29] / upper p 0.2750; excess +19.86; exact per 10k 63.36 vs 68.82
+band 1-5: pages 20, blocks 47, lines 253; one-edit per 10k observed 298.71 / shuffle mean 284.99 / central 95% [264.81 305.26] / upper p 0.1230; excess +13.72; exact per 10k 64.28 vs 68.31
+band 6-15: pages 37, blocks 132, lines 818; one-edit per 10k observed 297.96 / shuffle mean 282.75 / central 95% [272.33 293.25] / upper p 0.0020; excess +15.22; exact per 10k 78.90 vs 79.25
+band 16-30: pages 22, blocks 85, lines 710; one-edit per 10k observed 388.33 / shuffle mean 360.96 / central 95% [346.55 375.56] / upper p 0.0010; excess +27.37; exact per 10k 130.30 vs 118.85
+band 31-60: pages 47, blocks 81, lines 580; one-edit per 10k observed 287.28 / shuffle mean 268.13 / central 95% [252.09 284.48] / upper p 0.0140; excess +19.15; exact per 10k 71.17 vs 65.68
+band 61+: pages 74, blocks 122, lines 827; one-edit per 10k observed 341.51 / shuffle mean 322.21 / central 95% [305.07 338.97] / upper p 0.0140; excess +19.31; exact per 10k 114.44 vs 109.83
+== IT2a-n.txt
+band 0: pages 2, blocks 8, lines 37; one-edit per 10k observed 298.99 / shuffle mean 269.36 / central 95% [219.25 314.51] / upper p 0.1130; excess +29.63; exact per 10k 69.41 vs 73.50
+band 1-5: pages 20, blocks 48, lines 248; one-edit per 10k observed 286.68 / shuffle mean 265.89 / central 95% [249.39 282.34] / upper p 0.0070; excess +20.79; exact per 10k 64.36 vs 64.01
+band 6-15: pages 37, blocks 131, lines 821; one-edit per 10k observed 285.44 / shuffle mean 274.12 / central 95% [263.87 284.39] / upper p 0.0210; excess +11.32; exact per 10k 76.27 vs 75.60
+band 16-30: pages 22, blocks 87, lines 710; one-edit per 10k observed 376.04 / shuffle mean 353.03 / central 95% [339.78 367.55] / upper p 0.0010; excess +23.01; exact per 10k 124.02 vs 113.57
+band 31-60: pages 47, blocks 82, lines 581; one-edit per 10k observed 268.21 / shuffle mean 247.87 / central 95% [233.67 264.5 ] / upper p 0.0040; excess +20.33; exact per 10k 65.54 vs 60.81
+band 61+: pages 74, blocks 122, lines 818; one-edit per 10k observed 318.33 / shuffle mean 303.72 / central 95% [287.67 320.27] / upper p 0.0460; excess +14.61; exact per 10k 112.15 vs 107.69
+verdict vs prereg (ZL far bands excess > 0 and upper p < 0.05): PASS
