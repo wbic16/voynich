@@ -1,0 +1,15 @@
+=== ZL3b-n.txt: 342 usable label tokens ===
+band f2-f25: items=7 test=4 sections=1 -> UNDERPOWERED, not run
+band f26-f50: items=1 test=0 sections=0 -> UNDERPOWERED, not run
+band f51-f75: train=65 test=97 acc=0.3196 majority=0.0000 perm_mean=0.4427 perm_p95=0.5361 -> no clear
+band f76-f99: train=82 test=63 acc=0.6825 majority=0.4762 perm_mean=0.5210 perm_p95=0.6190 -> CLEARS p95
+band f100-f116: items=27 test=9 sections=2 -> UNDERPOWERED, not run
+
+=== IT2a-n.txt: 517 usable label tokens ===
+band f2-f25: items=0 test=0 sections=0 -> UNDERPOWERED, not run
+band f26-f50: items=1 test=0 sections=0 -> UNDERPOWERED, not run
+band f51-f75: train=72 test=115 acc=0.4174 majority=0.8174 perm_mean=0.4989 perm_p95=0.5826 -> no clear
+band f76-f99: train=151 test=85 acc=0.4824 majority=0.3529 perm_mean=0.5762 perm_p95=0.6588 -> no clear
+band f100-f116: items=93 test=74 sections=1 -> UNDERPOWERED, not run
+
+PREDICTION: HELD (at least one band clears)
