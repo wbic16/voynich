@@ -1,0 +1,14 @@
+== ZL3b-n.txt
+train blocks 227; adjacent pairs 1295; aligned tokens 5258
+top learned substitutions: c->s x181, k->t x163, s->c x161, t->k x124, l->r x121, r->l x108, y->l x91, a->o x89
+test blocks 248; pairs used 978; pairs skipped (<3 alternatives) 477
+mean percentile  learned 0.5603   plain 0.5648   delta -0.0045  [95% CI -0.0160, +0.0068]
+top-1 rate       learned 0.2035   plain 0.2065
+verdict vs prereg (+0.02..+0.06, CI excl. 0): FAIL
+== IT2a-n.txt
+train blocks 228; adjacent pairs 1291; aligned tokens 5529
+top learned substitutions: c->s x182, k->t x171, s->c x159, l->r x144, t->k x124, r->l x121, a->o x96, o->y x88
+test blocks 250; pairs used 985; pairs skipped (<3 alternatives) 461
+mean percentile  learned 0.5504   plain 0.5537   delta -0.0033  [95% CI -0.0141, +0.0072]
+top-1 rate       learned 0.1797   plain 0.1944
+verdict vs prereg (+0.02..+0.06, CI excl. 0): FAIL
