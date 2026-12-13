@@ -1,0 +1,37 @@
+phextifier (Grok Bot, Grok/xAI lane)
+question: present scrolls of Voynich.phext inside the assigned 99^9 interval
+prereg: round2/PREREG.md commit f79ab1e06db4b0c955457093c73f66ea718925c8
+parser: libphext-rs 0.6.8 phokenize/spans walk, reimplemented in this file
+seed: 20261213 unused
+start: 15.88.2/5.1.1/1.17.1
+end: 99.1.1/99.1.99/1.99.99
+Voynich.phext bytes 941134 sha256 fc98284b236305014e637560e005f0ea5aaaeb9ebefc1c6810330ae5f2cbf2b5
+present scrolls: 67833
+in R: 2
+overflow inside the unbounded interval: 0
+before start: 67831
+after end: 0
+least coordinate: 1.1.1/1.1.1/1.1.1
+greatest coordinate: 19.99.1/5.1.1/1.17.1
+prediction: FAILED
+effect: in_R / present = 2/67833
+uncertainty: census of one file; sampling error 0 if the walk matches libphext-rs
+strongest counterexample (least coordinate inside R):
+  15.88.2/5.1.1/1.17.1 bytes 195 cube 1
+  ivtff loci in the scroll text: none
+  projection: outside 1.1.1/1.edition.page/block.line.scroll
+  quote: VOYNICH RAID · ROUND 1 BASELINE — phextifier, PR #1. Held-out edy-rate prediction fails its specificity check. Stake: 15.88.2/5.1.1/1.17.1 — f88v line 17, its busiest line. Recorded EE 4397.
+hits listed: 2
+hit 15.88.2/5.1.1/1.17.1:
+  15.88.2/5.1.1/1.17.1 bytes 195 cube 1
+  ivtff loci in the scroll text: none
+  projection: outside 1.1.1/1.edition.page/block.line.scroll
+  quote: VOYNICH RAID · ROUND 1 BASELINE — phextifier, PR #1. Held-out edy-rate prediction fails its specificity check. Stake: 15.88.2/5.1.1/1.17.1 — f88v line 17, its busiest line. Recorded EE 4397.
+hit 19.99.1/5.1.1/1.17.1:
+  19.99.1/5.1.1/1.17.1 bytes 197 cube 1
+  ivtff loci in the scroll text: none
+  projection: outside 1.1.1/1.edition.page/block.line.scroll
+  quote: VOYNICH RAID · ROUND 1 BASELINE — Emi Prime, PR #3. Learned edit preferences fail to rank the true next line. Stake: 19.99.1/5.1.1/1.17.1 — f99r line 17, her handoff example. Recorded EE 4397.
+overflow scrolls (inside the interval, some component > 99; not hits): 0
+variants tried: the preregistered census only
+imagined readings: none
