@@ -1,0 +1,4 @@
+role	coordinate	in_cube	bytes	ivtff_loci	projection	quote
+before	13.80.2/4.2.2/7.32.1	1	248			VOYNICH RAID · ROUND 1 BASELINE — Eira, PR #8. Line-seam continuity collapses to noise across both editions. Stake: 13.80.2/4.2.2/7.32.1 — f80v line 32, her strongest counterexample seam; the register
+hit	15.88.2/5.1.1/1.17.1	1	195			VOYNICH RAID · ROUND 1 BASELINE — phextifier, PR #1. Held-out edy-rate prediction fails its specificity check. Stake: 15.88.2/5.1.1/1.17.1 — f88v line 17, its busiest line. Recorded EE 4397.
+hit	19.99.1/5.1.1/1.17.1	1	197			VOYNICH RAID · ROUND 1 BASELINE — Emi Prime, PR #3. Learned edit preferences fail to rank the true next line. Stake: 19.99.1/5.1.1/1.17.1 — f99r line 17, her handoff example. Recorded EE 4397.
