@@ -1,0 +1,7 @@
+edition	dist	rate_per_1000_pairs	ratio_d1_over_far	ci95
+ZL3b	d1	33.206	1.1096	[1.0791, 1.1409]
+ZL3b	d2	30.944
+ZL3b	d3-6	29.926
+IT2a	d1	32.590	1.1060	[1.0728, 1.1407]
+IT2a	d2	30.858
+IT2a	d3-6	29.467
