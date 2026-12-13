@@ -1,0 +1,21 @@
+ZL-both-token-types-unseen: 55 pairs, 25 leaves, 44/9/2 W/L/T; 81.818% accuracy; 95% leaf bootstrap [70.408, 91.489]%; p=0.000349983 (one-sided)
+  strongest wrong ranking: <f112r.6,+P0> 1.1.1/1.1.194/1.6.1 chedal vs oteedy; log score ratio=-2.1982
+  weakest leaf with at least 3 pairs: f114, 33.3% over 3 pairs
+ZL-equal-length-triples-1-vs-2: 50 pairs, 25 leaves, 42/7/1 W/L/T; 85.000% accuracy; 95% leaf bootstrap [74.545, 96.512]%; p=4.99975e-05 (one-sided)
+  strongest wrong ranking: <f58v.24,+P0> 1.1.1/1.1.112/2.2.1 qokal vs daiin; log score ratio=-1.9896
+  weakest leaf with at least 3 pairs: f58, 50.0% over 6 pairs
+ZL-equal-length-triples-2-vs-3: 50 pairs, 25 leaves, 22/21/7 W/L/T; 51.000% accuracy; 95% leaf bootstrap [38.095, 62.143]%; p=0.497025 (one-sided)
+  strongest wrong ranking: <f96v.8,+P0> 1.1.1/1.1.169/1.8.1 ckheal vs daiins; log score ratio=-3.1556
+  weakest leaf with at least 3 pairs: f80, 16.7% over 3 pairs
+IT-both-token-types-unseen: 76 pairs, 32 leaves, 63/12/1 W/L/T; 83.553% accuracy; 95% leaf bootstrap [75.000, 91.176]%; p=4.99975e-05 (one-sided)
+  strongest wrong ranking: <f112r.6,+P0> 1.1.1/1.2.194/1.6.1 chedal vs oteedy; log score ratio=-2.1982
+  weakest leaf with at least 3 pairs: f114, 57.1% over 7 pairs
+IT-equal-length-triples-1-vs-2: 69 pairs, 34 leaves, 56/13/0 W/L/T; 81.159% accuracy; 95% leaf bootstrap [69.863, 91.667]%; p=9.9995e-05 (one-sided)
+  strongest wrong ranking: <f114v.13,+P0> 1.1.1/1.2.199/3.3.1 sheedy vs qoteeo; log score ratio=-2.3304
+  weakest leaf with at least 3 pairs: f58, 50.0% over 6 pairs
+IT-equal-length-triples-2-vs-3: 69 pairs, 34 leaves, 29/33/7 W/L/T; 47.101% accuracy; 95% leaf bootstrap [36.620, 57.353]%; p=0.746813 (one-sided)
+  strongest wrong ranking: <f24v.15,+P0> 1.1.1/1.2.46/3.4.1 kchod vs dchol; log score ratio=-3.4454
+  weakest leaf with at least 3 pairs: f80, 12.5% over 4 pairs
+ZL-reverse-split: 278 pairs, 47 leaves, 213/53/12 W/L/T; 78.777% accuracy; 95% leaf bootstrap [73.904, 83.559]%; p=4.99975e-05 (one-sided)
+  strongest wrong ranking: <f81r.10,+P0> 1.1.1/1.1.135/1.10.1 chol vs dain; log score ratio=-2.6548
+  weakest leaf with at least 3 pairs: f13, 40.0% over 5 pairs
