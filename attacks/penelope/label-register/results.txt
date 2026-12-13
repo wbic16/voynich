@@ -1,0 +1,22 @@
+=== Edition 1: /home/wbic16/work-voynich/attacks/penelope/label-register/../../../ZL3b-n.txt ===
+label tokens usable=342  body tokens (same folios)=6496  label lines with no usable token=256  label tokens on unassigned folios=0
+label sections: {'herbal': 39, 'astronomical': 101, 'biological': 89, 'pharmaceutical': 107, 'recipes': 6}
+[labels] items=342 train=169 test=173
+[labels] accuracy=0.2543 (44/173)  majority-baseline=0.1908
+[labels] permutation mean=0.2667 p95=0.3295 max=0.3526
+[labels] top confusions: astronomical->pharmaceutical x44, astronomical->biological x21, biological->pharmaceutical x15
+[body] items=6496 train=3127 test=3369
+[body] accuracy=0.6355 (2141/3369)  majority-baseline=0.6177
+[body] top confusions: biological->pharmaceutical x392, pharmaceutical->biological x171, herbal->biological x155
+
+=== Edition 2: /home/wbic16/work-voynich/attacks/penelope/label-register/../../../IT2a-n.txt ===
+label tokens usable=517  body tokens (same folios)=6421  label lines with no usable token=81  label tokens on unassigned folios=0
+label sections: {'herbal': 30, 'astronomical': 127, 'biological': 112, 'pharmaceutical': 248}
+[labels] items=517 train=243 test=274
+[labels] accuracy=0.4161 (114/274)  majority-baseline=0.3796
+[labels] permutation mean=0.3761 p95=0.4270 max=0.4489
+[labels] top confusions: astronomical->pharmaceutical x65, biological->pharmaceutical x32, astronomical->biological x19
+[body] items=6421 train=3049 test=3372
+[body] accuracy=0.6560 (2212/3372)  majority-baseline=0.6240
+[body] top confusions: biological->pharmaceutical x413, pharmaceutical->biological x182, herbal->biological x145
+
